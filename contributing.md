@@ -197,7 +197,7 @@ between them without re-tuning every value.
 
 ---
 
-*dead-by-daylight-grid · Updated 2027-01-01 · Shared under the MIT License*
+*dead-by-daylight-grid · Updated 2027-01-02 · Shared under the MIT License*
 
 
-Updated 2027-01-01.
+Updated 2027-01-02.
